@@ -1,0 +1,23 @@
+:root{--bg:#fff7fa;--card:#fff;--ink:#0e2148;--pink:#d92470;--blush:#fde0ec;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root{--bg:#0b1532;--card:#14214a;--ink:#f6eef5;--blush:#33244f}}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 Nunito,system-ui,sans-serif;padding-bottom:90px}
+h1,h2,h3{font-family:"Baloo 2",system-ui,sans-serif;line-height:1.15}
+.w{max-width:1040px;margin:auto;padding:0 16px}
+header{display:flex;flex-wrap:wrap;gap:32px;align-items:center;justify-content:center;padding:36px 16px}
+header img{width:min(300px,75vw);border-radius:50%}header div{max-width:480px}
+h1{font-size:clamp(2rem,6vw,3.2rem)}h2{font-size:1.9rem;margin:48px 0 14px}
+.btn{display:inline-block;border:0;border-radius:99px;background:var(--pink);color:#fff;font:700 1rem Nunito,sans-serif;padding:11px 24px;cursor:pointer;text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:8px}
+nav a,.chip{border:2px solid var(--blush);background:var(--card);color:var(--ink);border-radius:99px;padding:5px 14px;font:700 .9rem Nunito,sans-serif;text-decoration:none;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+article{background:var(--card);border-radius:20px;overflow:hidden;margin:24px 0;scroll-margin-top:12px}
+.shot{aspect-ratio:3/2}.shot img{width:100%;height:100%;object-fit:cover;display:block}
+.shot.z{aspect-ratio:1/2;width:min(100%,340px);margin:auto}
+.info{padding:16px;display:grid;gap:10px}.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+.price{font:800 1.5rem "Baloo 2",sans-serif}select{font:inherit;padding:6px;border-radius:8px;background:var(--card);color:var(--ink)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.facts div{background:var(--blush);border-radius:16px;padding:16px}
+#cart{position:fixed;left:0;right:0;bottom:0;background:var(--card);box-shadow:0 -4px 20px #0003;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));max-height:55vh;overflow:auto}
+#items{list-style:none;padding:0}#items button{background:none;border:0;color:var(--pink);font-weight:700;cursor:pointer}
+footer{text-align:center;padding:40px 16px}
